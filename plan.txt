@@ -1,0 +1,638 @@
+I want to build a complete Python project named "Signature Verification using Image Processing and Longest Common Subsequence (LCS)".
+
+The objective is to verify whether two handwritten signatures belong to the same person by converting signature images into binary matrices, compressing the matrices, converting them into binary strings, and finally comparing them using the Longest Common Subsequence algorithm.
+
+The project must be modular, well documented, beginner friendly, and production-quality.
+
+----------------------------------------
+PROJECT OBJECTIVE
+----------------------------------------
+
+The system should compare
+
+1. Reference Signature (stored)
+2. Test Signature (uploaded by user)
+
+and return
+
+- Similarity Percentage
+- Genuine / Forged Result
+
+----------------------------------------
+PROJECT STRUCTURE
+----------------------------------------
+
+Create the following structure
+
+signature-verification-lcs/
+
+README.md
+
+requirements.txt
+
+main.py
+
+gui.py
+
+config.py
+
+preprocessing.py
+
+matrix_converter.py
+
+compressor.py
+
+sequence_converter.py
+
+lcs.py
+
+similarity.py
+
+verifier.py
+
+utils.py
+
+dataset/
+
+reference/
+
+test/
+
+results/
+
+screenshots/
+
+docs/
+
+----------------------------------------
+STEP 1
+IMAGE PREPROCESSING
+----------------------------------------
+
+Use OpenCV.
+
+Load image.
+
+Convert to grayscale.
+
+Resize every signature into a fixed size.
+
+Apply Gaussian Blur.
+
+Apply Thresholding.
+
+Remove unnecessary white borders.
+
+Return cleaned binary image.
+
+----------------------------------------
+STEP 2
+BINARY MATRIX
+----------------------------------------
+
+Convert the image into a binary matrix.
+
+White Pixel = 0
+
+Black Pixel = 1
+
+Return NumPy array.
+
+----------------------------------------
+STEP 3
+MATRIX COMPRESSION
+----------------------------------------
+
+Compress the matrix by
+
+Removing completely empty rows
+
+Removing completely empty columns
+
+Optionally implement Run Length Encoding for comparison.
+
+Keep both implementations.
+
+----------------------------------------
+STEP 4
+SEQUENCE CONVERSION
+----------------------------------------
+
+Flatten the compressed matrix into one long row.
+
+Example
+
+Matrix
+
+1 0 1
+
+0 1 0
+
+1 1 1
+
+becomes
+
+101010111
+
+Convert into string.
+
+----------------------------------------
+STEP 5
+LCS IMPLEMENTATION
+----------------------------------------
+
+Implement Longest Common Subsequence from scratch.
+
+Do NOT use external libraries.
+
+Create
+
+lcs_length()
+
+lcs_string()
+
+dynamic programming table
+
+time complexity explanation
+
+space complexity explanation
+
+----------------------------------------
+STEP 6
+SIMILARITY
+----------------------------------------
+
+Similarity Formula
+
+Similarity =
+
+LCS Length
+
+divided by
+
+Maximum Length
+
+times 100
+
+Return percentage.
+
+----------------------------------------
+STEP 7
+DECISION
+----------------------------------------
+
+If similarity >= configurable threshold
+
+return
+
+"Genuine Signature"
+
+otherwise
+
+"Forged Signature"
+
+Threshold should be stored inside config.py.
+
+----------------------------------------
+STEP 8
+GUI
+----------------------------------------
+
+Build GUI using Tkinter.
+
+Allow user to
+
+Upload Reference Signature
+
+Upload Test Signature
+
+Preview images
+
+Run verification
+
+Show similarity
+
+Show result
+
+Show DP matrix size
+
+----------------------------------------
+STEP 9
+VISUALIZATION
+----------------------------------------
+
+Display
+
+Original image
+
+Processed image
+
+Binary image
+
+Compressed matrix
+
+Binary string length
+
+Similarity %
+
+----------------------------------------
+STEP 10
+RESULTS
+----------------------------------------
+
+Save
+
+processed images
+
+comparison report
+
+logs
+
+inside results folder.
+
+----------------------------------------
+CODE QUALITY
+----------------------------------------
+
+Use
+
+Type hints
+
+Docstrings
+
+Comments
+
+Functions only
+
+Avoid global variables
+
+PEP8
+
+Error handling
+
+Logging
+
+----------------------------------------
+README
+----------------------------------------
+
+Generate a professional README containing
+
+Project overview
+
+Algorithm explanation
+
+Flowchart
+
+Folder structure
+
+Installation
+
+Requirements
+
+How to run
+
+Screenshots section
+
+Future scope
+
+References
+
+----------------------------------------
+EXTRAS
+----------------------------------------
+
+Provide
+
+Unit tests
+
+Sample dataset
+
+Sample signatures
+
+Complexity analysis
+
+Limitations
+
+Future improvements
+
+Make the project resume-worthy and easy for beginners to understand.
+I want to build a complete Python project named "Signature Verification using Image Processing and Longest Common Subsequence (LCS)".
+
+The objective is to verify whether two handwritten signatures belong to the same person by converting signature images into binary matrices, compressing the matrices, converting them into binary strings, and finally comparing them using the Longest Common Subsequence algorithm.
+
+The project must be modular, well documented, beginner friendly, and production-quality.
+
+----------------------------------------
+PROJECT OBJECTIVE
+----------------------------------------
+
+The system should compare
+
+1. Reference Signature (stored)
+2. Test Signature (uploaded by user)
+
+and return
+
+- Similarity Percentage
+- Genuine / Forged Result
+
+----------------------------------------
+PROJECT STRUCTURE
+----------------------------------------
+
+Create the following structure
+
+signature-verification-lcs/
+
+README.md
+
+requirements.txt
+
+main.py
+
+gui.py
+
+config.py
+
+preprocessing.py
+
+matrix_converter.py
+
+compressor.py
+
+sequence_converter.py
+
+lcs.py
+
+similarity.py
+
+verifier.py
+
+utils.py
+
+dataset/
+
+reference/
+
+test/
+
+results/
+
+screenshots/
+
+docs/
+
+----------------------------------------
+STEP 1
+IMAGE PREPROCESSING
+----------------------------------------
+
+Use OpenCV.
+
+Load image.
+
+Convert to grayscale.
+
+Resize every signature into a fixed size.
+
+Apply Gaussian Blur.
+
+Apply Thresholding.
+
+Remove unnecessary white borders.
+
+Return cleaned binary image.
+
+----------------------------------------
+STEP 2
+BINARY MATRIX
+----------------------------------------
+
+Convert the image into a binary matrix.
+
+White Pixel = 0
+
+Black Pixel = 1
+
+Return NumPy array.
+
+----------------------------------------
+STEP 3
+MATRIX COMPRESSION
+----------------------------------------
+
+Compress the matrix by
+
+Removing completely empty rows
+
+Removing completely empty columns
+
+Optionally implement Run Length Encoding for comparison.
+
+Keep both implementations.
+
+----------------------------------------
+STEP 4
+SEQUENCE CONVERSION
+----------------------------------------
+
+Flatten the compressed matrix into one long row.
+
+Example
+
+Matrix
+
+1 0 1
+
+0 1 0
+
+1 1 1
+
+becomes
+
+101010111
+
+Convert into string.
+
+----------------------------------------
+STEP 5
+LCS IMPLEMENTATION
+----------------------------------------
+
+Implement Longest Common Subsequence from scratch.
+
+Do NOT use external libraries.
+
+Create
+
+lcs_length()
+
+lcs_string()
+
+dynamic programming table
+
+time complexity explanation
+
+space complexity explanation
+
+----------------------------------------
+STEP 6
+SIMILARITY
+----------------------------------------
+
+Similarity Formula
+
+Similarity =
+
+LCS Length
+
+divided by
+
+Maximum Length
+
+times 100
+
+Return percentage.
+
+----------------------------------------
+STEP 7
+DECISION
+----------------------------------------
+
+If similarity >= configurable threshold
+
+return
+
+"Genuine Signature"
+
+otherwise
+
+"Forged Signature"
+
+Threshold should be stored inside config.py.
+
+----------------------------------------
+STEP 8
+GUI
+----------------------------------------
+
+Build GUI using Tkinter.
+
+Allow user to
+
+Upload Reference Signature
+
+Upload Test Signature
+
+Preview images
+
+Run verification
+
+Show similarity
+
+Show result
+
+Show DP matrix size
+
+----------------------------------------
+STEP 9
+VISUALIZATION
+----------------------------------------
+
+Display
+
+Original image
+
+Processed image
+
+Binary image
+
+Compressed matrix
+
+Binary string length
+
+Similarity %
+
+----------------------------------------
+STEP 10
+RESULTS
+----------------------------------------
+
+Save
+
+processed images
+
+comparison report
+
+logs
+
+inside results folder.
+
+----------------------------------------
+CODE QUALITY
+----------------------------------------
+
+Use
+
+Type hints
+
+Docstrings
+
+Comments
+
+Functions only
+
+Avoid global variables
+
+PEP8
+
+Error handling
+
+Logging
+
+----------------------------------------
+README
+----------------------------------------
+
+Generate a professional README containing
+
+Project overview
+
+Algorithm explanation
+
+Flowchart
+
+Folder structure
+
+Installation
+
+Requirements
+
+How to run
+
+Screenshots section
+
+Future scope
+
+References
+
+----------------------------------------
+EXTRAS
+----------------------------------------
+
+Provide
+
+Unit tests
+
+Sample dataset
+
+Sample signatures
+
+Complexity analysis
+
+Limitations
+
+Future improvements
+
+Make the project resume-worthy and easy for beginners to understand.
